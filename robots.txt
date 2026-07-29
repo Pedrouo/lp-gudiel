@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Não indexar arquivos privados ou de desenvolvimento
+Disallow: /node_modules/
+Disallow: /package*.json
+
+# Sitemap
+Sitemap: https://drgudielcardiologista.com/sitemap.xml
